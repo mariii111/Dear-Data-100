@@ -69,13 +69,13 @@ void draw() {
       continue;
     }
 
-    // spiral outward so students from the same country don't overlap
+    
     int count = seen[place]++;
     float r = 12 * sqrt(count);
     float x = mapX(lons[place]) + cos(count * 2.4) * r;
     float y = mapY(lats[place]) + sin(count * 2.4) * r;
 
-    // line thickness: year 1 = 1, year 2 = 3.5, year 3 = 6
+    
     float thickness = 1 + (row.getInt("Year of Study") - 1) * 2.5;
     drawStudent(x, y, row.getString("Gender"),
                 courseColor(row.getString("Course")), thickness);
@@ -84,7 +84,7 @@ void draw() {
   drawLegend();
 }
 
-// finds a country in the names list: returns its position, or -1 if missing
+
 int findCountry(String ethnicity) {
   if (ethnicity == null) return -1;
   for (int i = 0; i < names.length; i++) {
@@ -95,13 +95,12 @@ int findCountry(String ethnicity) {
   return -1;
 }
 
-// turns a longitude into an x pixel (the map image is 1921 pixels wide,
-// and we scale it down to fit our 960 pixel window)
+
 float mapX(float lon) {
   return (66 + (lon + 168) * 5.0) * BASE / 1921;
 }
 
-// turns a latitude into a y pixel, interpolating between measured points
+
 float mapY(float lat) {
   float[] knownLat = {-53, -34.8, -23, 0, 30, 41, 51.5, 71, 83.6};
   float[] knownY = {1389, 1270, 1213, 1102, 934, 865, 802, 655, 513};
@@ -115,7 +114,7 @@ float mapY(float lat) {
   return knownY[knownY.length - 1] * BASE / 1921;
 }
 
-// finds which group a course belongs to and returns that group's colour
+
 color courseColor(String course) {
   if (course == null) return groupColors[9];
   String c = course.toLowerCase();
@@ -132,7 +131,7 @@ color courseColor(String course) {
   return groupColors[9];   // journalism and media
 }
 
-// draws one student: a circle for Female, a square for Male
+
 void drawStudent(float x, float y, String gender, color c, float thickness) {
   stroke(c);
   strokeWeight(thickness);
@@ -159,14 +158,14 @@ void drawLegend() {
   fill(0, 150);
   rect(BASE / 2, 840, 940, 230);
 
-  // gender
+  // Gender
   label("Gender", 30, 745);
   drawStudent(40, 773, "Female", color(200), 1.5);
   label("Female", 56, 773);
   drawStudent(40, 797, "Male", color(200), 1.5);
   label("Male", 56, 797);
 
-  // year of study
+  // Year of Study
   label("Year of study (line thickness)", 30, 837);
   for (int year = 1; year <= 3; year++) {
     float y = 863 + (year - 1) * 24;
@@ -174,7 +173,7 @@ void drawLegend() {
     label("Year " + year, 62, y);
   }
 
-  // course colours: 5 per column
+  // Course Colours
   label("Course (colour)", 330, 745);
   for (int i = 0; i < groups.length; i++) {
     float x = 340 + (i / 5) * 300;
