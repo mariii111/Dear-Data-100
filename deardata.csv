@@ -1,81 +1,101 @@
 Ethnicity,Course,Gender,Speak Mother Tongue,Year of Study,Date
-Pakistani,Economics,Male,Yes,2nd Year,06/10/26
-Somali,Economics,Male,Yes,2nd Year,06/10/26
-Somali,Computer Science,Male,Yes,1st Year,06/10/26
-Afghan,Maths w Data Science,Male,Yes,1st Year,06/10/26
-Pakistani,Law,Female,No,3rd Year,06/10/26
-Bengali,Psychology,Female,No,3rd Year,06/10/26
-Pakistani,Psychology,Female,Yes,3rd Year,06/10/26
-Bengali,Psychology,Female,No,3rd Year,06/19/26
-Bengali,Economics,Female,Yes,2nd Year,06/10/26
-Kurdish,Finance,Male,Yes,1st Year,06/10/26
-Moldova,Finance,Female,No,1st Year,13/10/26
-Moroccan,Law,Female,No,2nd Year,13/10/26
-Algerian,Law,Female,No,2nd Year,13/10/26
-Somali,Midwifery,Female,Yes,2nd Year,13/10/26
-Eritrean,Midwifery,Female,Yes,2nd Year,13/10/26
-Bengali,Psychology,Female,Yes,1st Year,13/10/26
-Algerian,Speech & Language Therapy,Female,Yes,1st Year,13/10/26
-Pakistani,Sociology w Criminology,Female,No,1st Year,13/10/26
-Somali,Economics & Accounting,Female,Yes,2nd Year,13/10/26
-Moroccan,Midwifery,Female,No,2nd Year,13/10/26
-Uganda,Speech & Language Therapy,Male,Yes,3rd Year,20/10/26
-Ghana,Accounting & Finance,Male,Yes,3rd Year,20/10/26
-Jamaican,IR & Politics,Male,No,2nd Year,20/10/26
-Sierra Leone,Psychology w Criminology,Female,Yes,1st Year,20/10/26
-Ghanaian,Economics w Accounting,Male,No,1st Year,20/10/26
-Congolese,Business w Economics,Male,Yes,1st Year,20/10/26
-Yemeni,Law,Male,Yes,1st Year,20/10/26
-Albanian,Economics,Female,Yes,2nd Year,20/10/26
-Albanian,Economics,Female,Yes,2nd Year,20/10/26
-Pakistani,Psychology,Female,No,3rd Year,20/10/26
-Japanese,Business Management,Female,Yes,2nd Year,27/10/26
-Colombian,Biomedical Engineering,Male,No,1st Year,27/10/26
-Indian/Kenyan,Law,Female,No,1st Year,27/10/27
-Afghan,IR and Politics,Female,Yes,2nd Year,27/10/26
-Somali,IR and Politics,Female,Yes,2nd Year,27/10/26
-Turkish,Economics,Female,Yes,1st Year,27/10/26
-Turkish,Computer Science,Female,Yes,1st Year,27/10/26
-Algerian,Data Science,Male,Yes,2nd Year,27/10/26
-Afghan,Data Science,Male,Yes,2nd Year,27/10/26
-Syrian,Marketing,Male,Yes,2nd Year,27/10/26
-Nigerian,Law,Female,Yes,1st Year,18/11/26
-Ghanian,Law,Female,Yes,1st Year,18/11/26
-Somali,Law,Female,Yes,1st Year,18/11/26
-Somali,Civil Engineering,Male,Yes,2nd Year,18/11/26
-Pakistani,Sociology,Female,No,3rd Year,18/11/26
-Somali,Sociology,Female,Yes,3rd Year,18/11/26
-Philipino,International Law,Male,Yes,2nd Year,18/11/26
-Jamaican,Sociology,Male,No,2nd Year,18/11/26
-Turkish,Crimonology,Male,Yes,2nd Year,18/11/26
-Algerian,Aerospace Engineering,Male,Yes,2nd Year,18/11/26
-Somali,Actuarial Science,Male,Yes,1st Year,23/11/26
-Pakistani,Systems Engineering,Female,Yes,2nd Year,23/11/26
-Indian,Journalism,Female,No,2nd Year,23/11/26
-Indian,Psychology,Female,No,2nd Year,23/11/26
-Syrian,Business Management,Male,Yes,3rd Year,23/11/26
-Jamaican,Business Management,Male,No,3rd Year,23/11/26
-Chinese,Economics w Accounting,Female,Yes,2nd Year,23/11/26
-Vietnamese,International Politics,Female,Yes,1st Year,23/11/26
-Sri Lankan,Business,Male,Yes,2nd Year,23/11/26
-Indian,Computer Science,Female,Yes,1st Year,23/11/26
-Albanian,Criminology and Law,Female,Yes,2nd Year,30/11/26
-Pakistani,Sociology,Female,No,2nd Year,30/11/26
-Somali,Journalism,Female,Yes,1st Year,30/11/26
-British,Actuarial Science,Male,Yes,1st Year,30/11/26
-Iranian,Law,Female,Yes,2nd Year,30/11/26
-Egyptian,Law,Female,Yes,2nd Year,30/11/26
-Bengali,Media and Communications,Male,Yes,2nd Year,30/11/26
-Kurdish,Politics,Male,Yes,1st Year,30/11/26
-Yemeni,Politics,Female,No,3rd Year,30/11/26
-Moroccan,Business Management,Male,Yes,3rd Year,30/11/26
-Pakistani,Finance,Male,Yes,2nd Year,03/12/26
-Iranian,Journalism,Female,Yes,1st Year,03/12/26
-Turkish,Psychology,Female,No,2nd Year,03/12/26
-British,Psychology,Female,Yes,1st Year,03/12/26
-Indian,Psychology,Female,No,2nd Year,03/12/26
-Nigerian,Computer Science,Female,Yes,1st Year,03/12/26
-Indian,Accounting and Finance,Female,No,2nd Year,03/12/26
-Turkish,Law,Male,Yes,1st Year,03/12/26
-Iraqi,Law,Female,Yes,1st Year,03/12/26
-Jamaican,Sociology,Female,No,1st Year,03/12/26
+Pakistani,Economics,Male,Yes,2,06/10/26
+Somali,Economics,Male,Yes,2,06/10/26
+Somali,Computer Science,Male,Yes,1,06/10/26
+Afghan,Maths w Data Science,Male,Yes,1,06/10/26
+Pakistani,Law,Female,No,3,06/10/26
+Bengali,Psychology,Female,No,3,06/10/26
+Pakistani,Psychology,Female,Yes,3,06/10/26
+Bengali,Psychology,Female,No,3,06/10/26
+Bengali,Economics,Female,Yes,2,06/10/26
+Kurdish,Finance,Male,Yes,1,06/10/26
+Moldovan,Finance,Female,No,1,13/10/26
+Moroccan,Law,Female,No,2,13/10/26
+Algerian,Law,Female,No,2,13/10/26
+Somali,Midwifery,Female,Yes,2,13/10/26
+Eritrean,Midwifery,Female,Yes,2,13/10/26
+Bengali,Psychology,Female,Yes,1,13/10/26
+Algerian,Speech & Language Therapy,Female,Yes,1,13/10/26
+Pakistani,Sociology w Criminology,Female,No,1,13/10/26
+Somali,Economics w Accounting,Female,Yes,2,13/10/26
+Moroccan,Midwifery,Female,No,2,13/10/26
+Ugandan,Speech & Language Therapy,Male,Yes,3,20/10/26
+Ghanaian,Accounting & Finance,Male,Yes,3,20/10/26
+Jamaican,IR & Politics,Male,No,2,20/10/26
+Sierra Leonean,Psychology w Criminology,Female,Yes,1,20/10/26
+Ghanaian,Economics w Accounting,Male,No,1,20/10/26
+Congolese,Business w Economics,Male,Yes,1,20/10/26
+Yemeni,Law,Male,Yes,1,20/10/26
+Albanian,Economics,Female,Yes,2,20/10/26
+Albanian,Economics,Female,Yes,2,20/10/26
+Pakistani,Psychology,Female,No,3,20/10/26
+Japanese,Business Management,Female,Yes,2,27/10/26
+Colombian,Biomedical Engineering,Male,No,1,27/10/26
+Indian,Law,Female,No,1,27/10/26
+Afghan,IR & Politics,Female,Yes,2,27/10/26
+Somali,IR & Politics,Female,Yes,2,27/10/26
+Turkish,Economics,Female,Yes,1,27/10/26
+Turkish,Computer Science,Female,Yes,1,27/10/26
+Algerian,Data Science,Male,Yes,2,27/10/26
+Afghan,Data Science,Male,Yes,2,27/10/26
+Syrian,Marketing,Male,Yes,2,27/10/26
+Nigerian,Law,Female,Yes,1,18/11/26
+Ghanaian,Law,Female,Yes,1,18/11/26
+Somali,Law,Female,Yes,1,18/11/26
+Somali,Civil Engineering,Male,Yes,2,18/11/26
+Pakistani,Sociology,Female,No,3,18/11/26
+Somali,Sociology,Female,Yes,3,18/11/26
+Filipino,International Law,Male,Yes,2,18/11/26
+Jamaican,Sociology,Male,No,2,18/11/26
+Turkish,Crimonology,Male,Yes,2,18/11/26
+Algerian,Aerospace Engineering,Male,Yes,2,18/11/26
+Somali,Actuarial Science,Male,Yes,1,23/11/26
+Pakistani,Systems Engineering,Female,Yes,2,23/11/26
+Indian,Journalism,Female,No,2,23/11/26
+Indian,Psychology,Female,No,2,23/11/26
+Syrian,Business Management,Male,Yes,3,23/11/26
+Jamaican,Business Management,Male,No,3,23/11/26
+Chinese,Economics w Accounting,Female,Yes,2,23/11/26
+Vietnamese,International Politics,Female,Yes,1,23/11/26
+Sri Lankan,Business,Male,Yes,2,23/11/26
+Indian,Computer Science,Female,Yes,1,23/11/26
+Albanian,Criminology & Law,Female,Yes,2,30/11/26
+Pakistani,Sociology,Female,No,2,30/11/26
+Somali,Journalism,Female,Yes,1,30/11/26
+British,Actuarial Science,Male,Yes,1,30/11/26
+Iranian,Law,Female,Yes,2,30/11/26
+Egyptian,Law,Female,Yes,2,30/11/26
+Bengali,Media & Communications,Male,Yes,2,30/11/26
+Kurdish,Politics,Male,Yes,1,30/11/26
+Yemeni,Politics,Female,No,3,30/11/26
+Moroccan,Business Management,Male,Yes,3,30/11/26
+Pakistani,Finance,Male,Yes,2,03/12/26
+Iranian,Journalism,Female,Yes,1,03/12/26
+Turkish,Psychology,Female,No,2,03/12/26
+British,Psychology,Female,Yes,1,03/12/26
+Indian,Psychology,Female,No,2,03/12/26
+Nigerian,Computer Science,Female,Yes,1,03/12/26
+Indian,Accounting & Finance,Female,No,2,03/12/26
+Turkish,Law,Male,Yes,1,03/12/26
+Iraqi,Law,Female,Yes,1,03/12/26
+Jamaican,Sociology,Female,No,1,03/12/26
+Somali,Data Science,Male,No,2,07/12/26
+Bengali,Midwifery,Female,No,2,07/12/26
+Afghan,Politics,Female,Yes,1,07/12/26
+British,Business Management,Male,Yes,2,07/12/26
+Albanian,Computer Science,Female,No,2,07/12/26
+Somali,Law,Male,No,1,07/12/26
+Iranian,Data Science,Female,Yes,2,07/12/26
+Turkish,Law,Male,No,1,07/12/26
+Japanese,Economics,Female,Yes,3,07/12/26
+Indian,Business Management,Male,No,1,07/12/26
+Indian,Law,Female,Yes,3,07/12/26
+Nigerian,Economics w Accounting,Male,No,1,07/12/26
+Moroccan,Psychology,Female,Yes,1,07/12/26
+Eritrean,Sociology,Female,Yes,1,07/12/26
+Pakistani,Law,Male,Yes,2,07/12/26
+Jamaican,IR & Politics,Female,Yes,2,07/12/26
+Algerian,Finance,Female,No,1,07/12/26
+Syrian,Sociology w Crimonology,Female,Yes,3,07/12/26
+Pakistani,Aerospace Engineering,Male,Yes,2,07/12/26
+British,Media & Communciation,Male,Yes,3,07/12/26
